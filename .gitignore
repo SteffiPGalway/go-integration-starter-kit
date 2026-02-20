@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.out
+*.bin
+
+# Build output
+/dist
+/build
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
