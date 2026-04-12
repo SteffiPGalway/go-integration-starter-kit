@@ -1,0 +1,28 @@
+meta {
+  name: missing-fields
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/orders
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "message_id": "msg-1",
+    "supplier_id": "supplier-1",
+    "order": {
+      "order_id": "",
+      "currency": "EUR",
+      "total_amount": 100,
+      "lines": []
+    }
+  }
+}

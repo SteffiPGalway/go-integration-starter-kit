@@ -1,0 +1,79 @@
+{
+  "info": {
+    "name": "Go Integration Starter Kit",
+    "_postman_id": "integration-starter-kit",
+    "description": "API collection for testing the integration service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Order - Success",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/orders",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["orders"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message_id\": \"msg-1\",\n  \"supplier_id\": \"supplier-1\",\n  \"order\": {\n    \"order_id\": \"ord-1\",\n    \"order_date\": \"2026-02-01\",\n    \"currency\": \"EUR\",\n    \"total_amount\": 100,\n    \"lines\": [\n      {\n        \"sku\": \"SKU-1\",\n        \"qty\": 1,\n        \"unit_price\": 100\n      }\n    ]\n  }\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Order - Invalid JSON",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/orders",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["orders"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ invalid json }"
+        }
+      }
+    },
+    {
+      "name": "Create Order - Validation Error",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/orders",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["orders"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message_id\": \"msg-1\",\n  \"supplier_id\": \"supplier-1\",\n  \"order\": {\n    \"order_id\": \"\",\n    \"currency\": \"\",\n    \"total_amount\": 0,\n    \"lines\": []\n  }\n}"
+        }
+      }
+    }
+  ]
+}

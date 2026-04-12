@@ -1,19 +1,29 @@
 # Binaries
+/bin/
+/build/
 *.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+server
+
+# Go build files
+*.test
 *.out
-*.bin
 
-# Build output
-/dist
-/build
+# Dependency directories (rare in Go modules, but safe)
+/vendor/
 
-# Go workspace
-go.work
-go.work.sum
+# Environment files
+.env
 
-# IDE
+# macOS
+.DS_Store
+
+# IDEs
 .vscode/
 .idea/
 
-# OS
-.DS_Store
+# Logs
+*.log
