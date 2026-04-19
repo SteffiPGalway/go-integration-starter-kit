@@ -28,14 +28,41 @@ The system is structured into clear layers:
 
 You can test the API using:
 
-- Postman (included collection)
-- Bruno (Git-friendly API client)
+- Postman
+- Bruno
 
 ### Using Bruno
 
 1. Open Bruno
 2. Load the `/bruno` folder
 3. Run requests
+
+### Using VS Code
+
+```
+go run ./cmd/server
+```
+
+```
+curl -X POST http://localhost:8080/orders \
+  -H "Content-Type: application/json" \
+  -d '{
+    "message_id": "msg-1",
+    "supplier_id": "supplier-1",
+    "order": {
+      "order_id": "ord-1",
+      "currency": "EUR",
+      "total_amount": 100,
+      "lines": [
+        {
+          "sku": "SKU-1",
+          "qty": 1,
+          "unit_price": 100
+        }
+      ]
+    }
+  }’
+```
 
 ## Who this is for
 
