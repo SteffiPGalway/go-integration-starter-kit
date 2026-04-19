@@ -24,6 +24,24 @@ The system is structured into clear layers:
 - `domain` → core business model
 - `handler` → HTTP layer
 
+## Who this is for
+
+- Backend developers
+- Engineers working with APIs or ERP systems
+- Developers preparing for backend/system design interviews
+
+## Premium Version
+
+This repository is part of a premium learning package.
+
+The full version includes:
+
+- Extended validation scenarios
+- Error handling patterns
+- Production-ready structure
+- Cheat sheet (PDF)
+- Real-world integration patterns explained
+
 ## API Testing
 
 You can test the API using:
@@ -63,21 +81,3 @@ curl -X POST http://localhost:8080/orders \
     }
   }’
 ```
-
-## Who this is for
-
-- Backend developers
-- Engineers working with APIs or ERP systems
-- Developers preparing for backend/system design interviews
-
-## Premium Version
-
-This repository is part of a premium learning package.
-
-The full version includes:
-
-- Extended validation scenarios
-- Error handling patterns
-- Production-ready structure
-- Cheat sheet (PDF)
-- Real-world integration patterns explained
